@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="OG SALOON — Look Sharp. Feel Confident. Book your grooming appointment.">
+  <title>OG SALOON | Look Sharp. Feel Confident.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="OG SALOON home"><span>OG</span><small>SALOON</small></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#booking" class="nav-cta">Book an appointment</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">GROOMING • STYLE • CONFIDENCE</p>
+        <h1>Look sharp.<br><em>Feel confident.</em></h1>
+        <p class="hero-text">A fresh cut. A clean finish. Your style, taken seriously.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#booking">Book your visit <span>↗</span></a>
+          <a class="text-link" href="#services">Explore services</a>
+        </div>
+        <div class="hero-note"><span class="dot"></span> Your neighbourhood grooming destination</div>
+      </div>
+      <div class="hero-visual">
+        <div class="photo-frame">
+          <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1200&q=85" alt="Modern barber shop interior">
+          <div class="photo-label"><span>OG / 001</span><span>THE ART OF GROOMING</span></div>
+        </div>
+        <div class="vertical-word">EST. YOUR STYLE</div>
+      </div>
+      <div class="hero-index">01 — 03</div>
+    </section>
+
+    <section class="intro-strip" id="about">
+      <p>GOOD STYLE ISN'T AN ACCIDENT.</p>
+      <p>It's attention to detail, skilled hands, and a little time for yourself.</p>
+    </section>
+
+    <section class="services section-wrap" id="services">
+      <div class="section-heading">
+        <div><p class="eyebrow">WHAT WE DO</p><h2>Made for your<br><em>best look.</em></h2></div>
+        <p class="section-description">From a precise haircut to a full refresh, find the service that fits your style.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card"><span class="service-number">01</span><div><h3>Haircut</h3><p>Clean fades, classic cuts and modern styles.</p></div><span class="service-arrow">↗</span></article>
+        <article class="service-card"><span class="service-number">02</span><div><h3>Beard styling</h3><p>Sharp lines and a shape that suits you.</p></div><span class="service-arrow">↗</span></article>
+        <article class="service-card"><span class="service-number">03</span><div><h3>Hair wash</h3><p>A refreshing wash and a clean finish.</p></div><span class="service-arrow">↗</span></article>
+        <article class="service-card"><span class="service-number">04</span><div><h3>Hair colouring</h3><p>A fresh tone or a complete colour change.</p></div><span class="service-arrow">↗</span></article>
+        <article class="service-card"><span class="service-number">05</span><div><h3>Facial</h3><p>A reset for your skin and your routine.</p></div><span class="service-arrow">↗</span></article>
+        <article class="service-card"><span class="service-number">06</span><div><h3>Hair spa</h3><p>Take a break and give your hair some care.</p></div><span class="service-arrow">↗</span></article>
+      </div>
+    </section>
+
+    <section class="booking-section" id="booking">
+      <div class="booking-copy">
+        <p class="eyebrow">YOUR CHAIR IS WAITING</p>
+        <h2>Make time for<br><em>yourself.</em></h2>
+        <p>Choose your service and preferred time. We'll get in touch to confirm your appointment.</p>
+        <div class="booking-detail"><span>01</span><p>Pick your service</p></div>
+        <div class="booking-detail"><span>02</span><p>Choose a date and time</p></div>
+        <div class="booking-detail"><span>03</span><p>We'll confirm your booking</p></div>
+      </div>
+      <form class="booking-form" id="bookingForm">
+        <h3>Book an appointment</h3>
+        <label for="customerName">Your name</label>
+        <input id="customerName" name="name" placeholder="Enter your name" required>
+        <label for="customerPhone">Phone number</label>
+        <input id="customerPhone" name="phone" type="tel" inputmode="tel" placeholder="Your mobile number" required>
+        <label for="service">Choose a service</label>
+        <select id="service" name="service" required>
+          <option value="">Select a service</option>
+          <option>Haircut</option><option>Beard styling</option><option>Hair wash</option>
+          <option>Hair colouring</option><option>Facial</option><option>Hair spa</option>
+        </select>
+        <div class="form-row">
+          <div><label for="date">Preferred date</label><input id="date" name="date" type="date" required></div>
+          <div><label for="time">Preferred time</label><input id="time" name="time" type="time" required></div>
+        </div>
+        <label for="notes">Anything else? <span class="optional">(optional)</span></label>
+        <textarea id="notes" name="notes" rows="3" placeholder="Add a note"></textarea>
+        <button class="button button-dark submit-button" type="submit">Request booking <span>↗</span></button>
+        <p class="form-message" id="formMessage" role="status">Demo form: connect the database before accepting real bookings.</p>
+      </form>
+    </section>
+
+    <section class="closing section-wrap">
+      <p class="eyebrow">OG SALOON</p>
+      <h2>Your style.<br><em>Your statement.</em></h2>
+      <a href="#booking" class="button button-outline">Book your visit <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand brand-footer" href="#home"><span>OG</span><small>SALOON</small></a>
+    <p>Look Sharp. Feel Confident.</p>
+    <p>© <span id="year"></span> OG SALOON. All rights reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
